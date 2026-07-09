@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Posts</title>
+</head>
+<body>
+
+{% for post in posts %}
+   <a href="{% url 'post_detail' post.slug %}">{{ post.title }}</a>
+{% empty %}
+    <p>Bu yerda hali post mavjud emas</p>
+{% endfor %}
+
+</body>
+</html>
